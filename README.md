@@ -5,6 +5,10 @@ Este repositorio contiene el sistema de simulación funcional para una **Consola
 El proyecto ha sido diseñado bajo estándares estrictos de ingeniería de software, implementando una arquitectura desacoplada que separa la lógica analítica de sensores de la capa de presentación visual.
 
 ---
+## Documentación Técnica e Informe Ejecutivo
+El análisis detallado de los hilos de ejecución, los algoritmos de clasificación analítica de amenazas de vectores de colisión y la matriz de trazabilidad de atributos de calidad se detallan en el reporte formal de ingeniería en inglés.
+* **[📥 Descargar Informe de Ingeniería de Sistemas y Consola Táctica (PDF)](./docs/Naval_Tactical_Radar_HMI_Report.pdf)**
+---
 
 ## Arquitectura y Tecnologías Utilizadas
 
@@ -18,16 +22,20 @@ El proyecto ha sido diseñado bajo estándares estrictos de ingeniería de softw
 ## Estructura del Proyecto
 
 ```text
-NAVAL TACTICAL RADAR CONSOLE/
+NAVAL_TACTICAL_RADAR_CONSOLE/
+├── docs/
+│   └── Naval_Tactical_Radar_HMI_Report.pdf  # Informe oficial de ingeniería de defensa
 ├── src/
 │   ├── core/
-│   │   └── radar_logic.py       # Motor lógico y clasificación de amenazas
+│   │   └── radar_logic.py       # Motor lógico puro y clasificación de amenazas
 │   └── ui/
-│       └── main_window.py       # Interfaz gráfica táctica y control de buffers
+│       └── main_window.py       # Interfaz gráfica táctica y control de buffers RAM
 ├── tests/
-│   └── test_radar.py            # Batería de pruebas unitarias automatizadas
-├── app.py                       # Punto de entrada de la aplicación
-└── requirements.txt             # Dependencias del proyecto
+│   └── test_radar.py            # Batería de pruebas unitarias automatizadas (PyTest)
+├── .gitignore                  # Archivos excluidos del control de versiones
+├── app.py                       # Punto de entrada ejecutable de la aplicación
+├── README.md                   # Documentación principal del repositorio
+└── requirements.txt            # Dependencias técnicas de librerías del proyecto
 
 ```
 ---
